@@ -1,6 +1,6 @@
 ### Requirements
 
-* PHP 7.0 or higher
+* PHP 7.1 or higher
 * Composer
 
 ### Installation
