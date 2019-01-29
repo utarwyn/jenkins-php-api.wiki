@@ -1,11 +1,11 @@
-## Initialize the API
+## Initialization
 
-Firstly, you have to construct the **Jenkins** object with **3 needed parameters**.
-* The root URL where the Jenkins server is started.
-* The username to connect with.
-* The API Token associated with the username.
+First, you have to construct the **Jenkins** object with at least **1 parameter**.
+* The root URL where the Jenkins server is running.
+* The username to connect with. *(optional, for a private instance)*
+* The API Token associated with the username. *(optional, for a private instance)*
 
-Exemple:
+Example:
 ```PHP
 <?php
 require "./vendor/autoload.php";
