@@ -1,15 +1,4 @@
-### Requirements
-
-* PHP 7.1 or higher
-* Composer
-
-### Installation
-
-1. Type ```composer init``` in your project directory if you haven't started a project yet.
-2. Type ```composer require utarwyn/jenkins-php-api``` to install this package.
-3. Require the **vendor/autoload.php** file into your script.
-
-### Initialize the API
+## Initialize the API
 
 Firstly, you have to construct the **Jenkins** object with **3 needed parameters**.
 * The root URL where the Jenkins server is started.
