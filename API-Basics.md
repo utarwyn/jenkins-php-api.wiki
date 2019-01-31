@@ -1,22 +1,18 @@
-## Initialization
+# Initialization
 
 First, you have to construct the **Jenkins** object with at least **1 parameter**.
-* The root URL where the Jenkins server is running.
-* The username to connect with. *(optional, for a private instance)*
-* The API Token associated with the username. *(optional, for a private instance)*
+* Root URL where the Jenkins server is running.
+* Username of the account to connect with. *(optional, for a private instance)*
+* API token associated with the account. *(optional, for a private instance)*
 
-Example:
+Usage:
 ```PHP
 <?php
 require "./vendor/autoload.php";
 
 use \Utarwyn\Jenkins\Jenkins;
 
-$jenkins = new Jenkins("URL OF JENKINS", "username", "API_TOKEN");
-
-// You can call many methods directly on this object like:
-echo "Version of the server: {$jenkins->getVersion()}<br />";
-echo "Number of plugins installed: {$jenkins->getPluginManager()->getNbPlugins()}<br />";
+$jenkins = new Jenkins("https://myjenkinsserver.com", "username", "api_token");
 ?>
 ```
 
@@ -28,3 +24,7 @@ echo "Number of plugins installed: {$jenkins->getPluginManager()->getNbPlugins()
 4. Click the ```Show API Token...``` button.
 
 You can also change your API token by clicking on the ```Change API Token``` button.
+
+# Get server information
+
+All server information are automatically stored in the **Jenkins** object when connecting.
