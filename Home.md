@@ -8,7 +8,7 @@
 3. Require the **vendor/autoload.php** file into your script.
 
 ## Available Methods
-* **basics**: [initialization](https://github.com/utarwyn/jenkins-php-api/wiki/API-Basics#initialization)
+* **basics**: [initialization](https://github.com/utarwyn/jenkins-php-api/wiki/API-Basics#initialization), [get server info](https://github.com/utarwyn/jenkins-php-api/wiki/API-Basics#get-server-information)
 * build:
 * job:
 * queue:
